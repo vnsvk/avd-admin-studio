@@ -4,7 +4,7 @@ export default function Login({ onLogin, status }) {
       <section className="app-main" style={{ alignItems: "center", justifyContent: "center" }}>
         <div className="card" style={{ maxWidth: "420px", width: "100%", marginTop: "80px" }}>
           <h2>Sign in</h2>
-          <p>Use your account to access AVD Ops Studio.</p>
+          <p>Use your account to access AVD Admin Studio.</p>
           <form
             onSubmit={(e) => {
               e.preventDefault();

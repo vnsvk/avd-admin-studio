@@ -14,7 +14,7 @@ export default function Sidebar({ activePanel, onSelect, isAdmin }) {
     <aside className="app-nav">
       <div className="brand">
         <div>
-          <strong>AVD Ops Studio</strong>
+          <strong>AVD Admin Studio</strong>
         </div>
       </div>
 

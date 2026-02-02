@@ -1,8 +1,8 @@
 {
-  "name": "avd-image-automation-app",
+  "name": "avd-admin-studio",
   "version": "0.1.0",
   "private": true,
-  "description": "Local UI and runner for AVD image automation",
+  "description": "Local UI and runner for AVD admin automation",
   "main": "app/server.js",
   "scripts": {
     "start": "node app/server.js",

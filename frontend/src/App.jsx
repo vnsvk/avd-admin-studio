@@ -121,7 +121,7 @@ export default function App() {
   }, []);
 
   useEffect(() => {
-    setPageTitle(panelLabels[activePanel] || "AVD Ops Studio");
+    setPageTitle(panelLabels[activePanel] || "AVD Admin Studio");
     const route = hashFromPanel(activePanel);
     if (window.location.hash !== `#${route}`) {
       window.history.replaceState(null, "", `#${route}`);

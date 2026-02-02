@@ -3,12 +3,12 @@ services:
     image: postgres:16
     restart: unless-stopped
     environment:
-      POSTGRES_DB: avd_automation
-      POSTGRES_USER: avd_app
-      POSTGRES_PASSWORD: avd_app_pass
+      POSTGRES_DB: avd_admin_studio
+      POSTGRES_USER: avd_admin
+      POSTGRES_PASSWORD: avd_admin_pass
     volumes:
       - avd_pgdata:/var/lib/postgresql/data
-  avd-automation:
+  avd-admin-studio:
     build: .
     ports:
       - "3000:3000"
@@ -16,9 +16,9 @@ services:
       - PORT=3000
       - PGHOST=db
       - PGPORT=5432
-      - PGDATABASE=avd_automation
-      - PGUSER=avd_app
-      - PGPASSWORD=avd_app_pass
+      - PGDATABASE=avd_admin_studio
+      - PGUSER=avd_admin
+      - PGPASSWORD=avd_admin_pass
       - STATIC_DIR=/app/frontend/dist
       - SESSION_SECRET=change-me
     depends_on:

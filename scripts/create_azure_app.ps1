@@ -1,5 +1,5 @@
 param(
-  [string]$AppName = "avd-automation-app",
+  [string]$AppName = "avd-admin-studio",
   [Parameter(Mandatory = $true)]
   [string]$SubscriptionId,
   [string[]]$AdditionalSubscriptions = @(),

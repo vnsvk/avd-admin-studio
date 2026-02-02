@@ -1,4 +1,4 @@
-# AVD Ops Studio
+# AVD Admin Studio
 
 A web UI and API for AVD image automation and VM lifecycle actions.
 The app provides:

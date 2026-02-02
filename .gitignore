@@ -1,0 +1,23 @@
+# Local Terraform variables (secrets)
+*.tfvars
+.env
+
+# Terraform state
+*.tfstate
+*.tfstate.*
+.terraform/
+tfplan
+terraform.tfstate.d/
+
+# IDE/editor
+.vscode/
+.idea/
+*~
+
+# Node
+node_modules/
+
+# App data
+saved-configs.json
+frontend/node_modules/
+frontend/dist/

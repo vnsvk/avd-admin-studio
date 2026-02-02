@@ -1,0 +1,42 @@
+# Example terraform.tfvars file. Copy to terraform.tfvars and fill in secrets.
+# Recommended: update LOCATION to a region with available SKUs (e.g., eastus2)
+subscription_id = ""
+location = "eastus2"
+resource_group_name = ""
+# Provide either vnet_id or set vnet_name + subnet_name
+vnet_id = ""
+# vnet_name = ""
+# subnet_name = ""
+
+# Optional: create_vnet=true will create a vnet/subnet in the provided region
+create_vnet = false
+
+tags_json = "{}"
+
+vm_name = "avd-image-vm"
+vm_size = "Standard_B2s_v2" # small general-purpose default to reduce SKU availability issues
+admin_username = ""
+admin_password = ""
+
+public_ip_enabled = false
+allow_rdp_cidrs = ""
+
+image_publisher = "MicrosoftWindowsDesktop"
+image_offer     = "Windows-10"
+image_sku       = "win10-21h2-pro"
+image_version   = "latest"
+
+storage_account_name = ""
+storage_container_name = "image-binaries"
+# Use either storage_account_key OR storage_sas (prefer SAS)
+storage_account_key = ""
+storage_sas = ""
+blob_prefix = ""
+
+installscripts_repo_url = "https://github.com/<GITHUB_USERNAME>/InstallScriptsDemo.git"
+adminscripts_repo_url = "https://github.com/<GITHUB_USERNAME>/AdminScriptsDemo.git"
+
+github_pat = ""
+git_branch = "main"
+bootstrap_script_url = ""
+use_cli = true

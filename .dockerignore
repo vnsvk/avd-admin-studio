@@ -1,0 +1,13 @@
+node_modules
+.git
+.terraform
+terraform.tfstate
+terraform.tfstate.backup
+tfplan
+terraform.tfstate.d
+.vscode
+*.log
+.env
+saved-configs.json
+frontend/node_modules
+frontend/dist
